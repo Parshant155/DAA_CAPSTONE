@@ -1,0 +1,1 @@
+Computer science includes many important topics such as data structures and algorithms. They help us organize information and solve problems efficiently. Plagiarism detection can compare documents by searching words and patterns. String matching is useful for searching words and patterns inside documents. Good algorithms save time and memory.

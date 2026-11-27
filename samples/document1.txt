@@ -1,0 +1,1 @@
+Data structures are an important part of computer science. They help us organize information and solve problems efficiently. Searching algorithms are used to find data quickly. String matching is useful for searching words and patterns inside documents. Efficient algorithms can save both time and memory.
